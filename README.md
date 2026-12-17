@@ -6,7 +6,7 @@ Building **Tanjong Sauce®** - bringing bold, authentic Malaysian flavours to th
 
 ### About me
 
-I'm the founder of **Tanjong Sauce®**, a premium sauce brand born from Penang's vibrant street food culture. What started as a passion for authentic local flavours has grown into a business crafting sauces that bring the taste of Malaysia to kitchens everywhere.
+**Tanjong Sauce®**, a premium sauce brand born from Penang's vibrant street food culture. What started as a passion for authentic local flavours has grown into a business crafting sauces that bring the taste of Malaysia to kitchens everywhere.
 
 - 🥫 **Founder** at Tanjong Sauce® - crafting sauces inspired by Penang's street food heritage
 - 💻 Building automation, AI workflows, and web tools
