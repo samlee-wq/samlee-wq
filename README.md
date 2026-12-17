@@ -29,7 +29,7 @@ Python - AI/ML - Automation - ERPNext - WordPress - GitHub Actions
 
 ### AI Agent Skills
 
-I run my business with AI agents (Hermes Agent) handling ops - cron jobs, API integrations, and system maintenance. The hard-won lessons from that are published as reusable agent skills:
+We run my business with AI agents handling ops - cron jobs, API integrations, and system maintenance. The hard-won lessons from that are published as reusable agent skills:
 
 - 🤖 [**vps-disk-cleanup**](skills/vps-disk-cleanup/SKILL.md) - safe VPS disk cleanup; overlayfs df/du traps, base image + swapfile gotchas, curated safe-delete list
 - ⏰ [**cron-prompt-template**](skills/cron-prompt-template/SKILL.md) - cron job prompts with mandatory verification; stops agents from reporting success without evidence
