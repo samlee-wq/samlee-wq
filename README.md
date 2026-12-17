@@ -40,7 +40,6 @@ More in the [skills/](skills/) folder. Built from real incidents - the common th
 ### Connect with me
 
 - 🌐 [Tanjong Sauce®](https://www.tanjongsauce.com)
-- 📧 samlgx01@gmail.com
 - 📧 sam.lee@tanjongsauce.com (business)
 - 📘 [Facebook](https://www.facebook.com/TanjongSauceOfficial)
 - 🎵 [TikTok @tanjongsauce](https://www.tiktok.com/@tanjongsauce)
